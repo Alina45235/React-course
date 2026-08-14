@@ -1,0 +1,14 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const task1_1 = require("./task1");
+const task2_1 = require("./task2");
+const task3_1 = require("./task3");
+console.log("=".repeat(50));
+console.log("РЕШЕНИЕ ДОМАШНЕГО ЗАДАНИЯ ПО TypeScript");
+console.log("=".repeat(50));
+(0, task1_1.runTask1)();
+(0, task2_1.runTask2)();
+(0, task3_1.runTask3)();
+console.log("\n" + "=".repeat(50));
+console.log("✅ ВСЕ ЗАДАЧИ ВЫПОЛНЕНЫ");
+console.log("=".repeat(50));

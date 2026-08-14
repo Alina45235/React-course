@@ -1,0 +1,92 @@
+.backButton {
+  display: inline-block;
+  margin-bottom: 1.8rem;
+  padding: 0.5rem 1rem;
+  background: #2c3e50;
+  color: white;
+  border-radius: 2rem;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.backButton:hover {
+  background: #1e2a3a;
+}
+
+.detailCard {
+  background: white;
+  border-radius: 2rem;
+  overflow: hidden;
+  box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .detailCard {
+    flex-direction: row;
+  }
+}
+
+.flagSection {
+  flex: 1.2;
+  background: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.flagLarge {
+  max-width: 100%;
+  max-height: 280px;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  object-fit: contain;
+}
+
+.infoSection {
+  flex: 1;
+  padding: 2rem;
+  background: #ffffff;
+}
+
+.countryName {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  color: #0f172a;
+  border-left: 6px solid #f59e0b;
+  padding-left: 1rem;
+}
+
+.emblemContainer {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.emblem {
+  max-width: 150px;
+  max-height: 150px;
+  background: #fef9e6;
+  padding: 0.8rem;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+}
+
+.detailsList {
+  margin-top: 1.5rem;
+}
+
+.detailsList p {
+  font-size: 1.1rem;
+  margin: 0.8rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px dashed #e2e8f0;
+}
+
+.label {
+  font-weight: 700;
+  color: #b45309;
+  display: inline-block;
+  width: 140px;
+}

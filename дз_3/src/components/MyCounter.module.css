@@ -1,0 +1,18 @@
+.counter {
+  text-align: center;
+  font-size: 24px;
+  color: #333;
+  margin: 15px 0;
+  padding: 10px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+.score {
+  font-size: 32px;
+  color: #f5576c;
+  font-weight: bold;
+}
